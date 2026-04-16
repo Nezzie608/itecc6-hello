@@ -1,0 +1,5 @@
+import { createClient } from '@supabase/supabase-js'
+const supabaseUrl = https//cjswtmhvmfudgkyzgacj.supabase.co
+const supabaseKey = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNqc3d0bWh2bWZ1ZGdreXpnYWNqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYyOTgyNTAsImV4cCI6MjA5MTg3NDI1MH0.KSAPho_YOsuuSYQDHqP3Am9ZiGwl8yZcIeKEawJQDw0
+
+export const supabase = createClient(supabaseUrl, supabaseKey)
